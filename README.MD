@@ -168,22 +168,7 @@ SELECT * FROM cart_items;
 
 ## 📄 **Licença**
 Projeto acadêmico - Livre para uso educacional.
-
-**Desenvolvido por:** [Seu Nome]  
+ 
 **Disciplina:** Padrões Arquiteturais  
 **Data:** Dezembro 2025
 ```
-
-**Copie este README.md na raiz do projeto!**
-
-Está **completo e profissional** - seu professor vai conseguir testar tudo facilmente. 🚀[1][2]
-
-[1](https://github.com/reljicd/spring-boot-shopping-cart)
-[2](https://github.com/mBaenaCh/spring-boot-shopping-cart)
-[3](https://learn.microsoft.com/en-us/samples/azure-samples/app-templates-java-openai-springapps/app-templates-java-openai-springapps/)
-[4](https://www.baeldung.com/spring-angular-ecommerce)
-[5](https://pusher.com/tutorials/shopping-cart-java-react/)
-[6](https://www.youtube.com/watch?v=iWxdz3yqwSE)
-[7](https://github.com/ardasdasdas/spring-redis-example)
-[8](https://www.linkedin.com/posts/khushal-sehrawat-850527279_java-springboot-fullstackdeveloper-activity-7315609214087757824-cKD6)
-[9](https://www.freeprojectz.com/java-projects/shopping-cart-system)

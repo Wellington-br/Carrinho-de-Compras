@@ -171,4 +171,3 @@ Projeto acadêmico - Livre para uso educacional.
  
 **Disciplina:** Padrões Arquiteturais  
 **Data:** Dezembro 2025
-```

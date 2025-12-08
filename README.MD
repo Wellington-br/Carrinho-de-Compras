@@ -178,7 +178,7 @@ Projeto acadêmico - Livre para uso educacional.
 ## **Este diagrama ilustra a seção 4 do seu relatório, mostrando a relação entre o Carrinho (Aggregate Root), os Itens e o Produto.**
 
 ```mermaid
-[classDiagram
+classDiagram
     class Cart {
         +Long id
         +List~CartItem~ items
@@ -219,5 +219,5 @@ Projeto acadêmico - Livre para uso educacional.
     CartItem "n" --> "1" Product : references
     DiscountPolicy <|.. PixDiscount : implements
     DiscountPolicy <|.. CreditCardDiscount : implements
-    Cart ..> DiscountPolicy : uses]
+    Cart ..> DiscountPolicy : uses
 

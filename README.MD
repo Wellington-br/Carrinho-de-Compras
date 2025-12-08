@@ -25,6 +25,7 @@ Sistema de e-commerce simples implementado com **Spring Boot** seguindo os padr�
 
 ## 🚀 **Como Executar**
 
+
 ### Pré-requisitos
 - **Java 17+**
 - **Maven 3.6+**
@@ -171,3 +172,52 @@ Projeto acadêmico - Livre para uso educacional.
  
 **Disciplina:** Padrões Arquiteturais  
 **Data:** Dezembro 2025
+
+```
+## **Diagrama**
+## **Este diagrama ilustra a seção 4 do seu relatório, mostrando a relação entre o Carrinho (Aggregate Root), os Itens e o Produto.**
+
+```mermaid
+[classDiagram
+    class Cart {
+        +Long id
+        +List~CartItem~ items
+        +BigDecimal totalAmount
+        +CartStatus status
+        +calculateTotal()
+        +applyDiscount(DiscountPolicy policy)
+    }
+
+    class CartItem {
+        +Long id
+        +Product product
+        +Integer quantity
+        +BigDecimal subtotal
+        +updateSubtotal()
+    }
+
+    class Product {
+        +Long id
+        +String name
+        +BigDecimal price
+    }
+
+    class DiscountPolicy {
+        <<interface>>
+        +apply(BigDecimal amount)
+    }
+
+    class PixDiscount {
+        +apply(BigDecimal amount)
+    }
+
+    class CreditCardDiscount {
+        +apply(BigDecimal amount)
+    }
+
+    Cart "1" *-- "0..*" CartItem : contains
+    CartItem "n" --> "1" Product : references
+    DiscountPolicy <|.. PixDiscount : implements
+    DiscountPolicy <|.. CreditCardDiscount : implements
+    Cart ..> DiscountPolicy : uses]
+

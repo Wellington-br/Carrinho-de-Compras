@@ -174,8 +174,8 @@ Projeto acadêmico - Livre para uso educacional.
 **Data:** Dezembro 2025
 
 ```
-## **Diagrama**
-## **Este diagrama ilustra a seção 4 do seu relatório, mostrando a relação entre o Carrinho (Aggregate Root), os Itens e o Produto.**
+**Diagrama**
+**Este diagrama ilustra a seção 4 do seu relatório, mostrando a relação entre o Carrinho (Aggregate Root), os Itens e o Produto.**
 
 ```mermaid
 classDiagram

@@ -178,47 +178,47 @@ Projeto acadêmico - Livre para uso educacional.
 ## **Este diagrama ilustra a seção 4 do seu relatório, mostrando a relação entre o Carrinho (Aggregate Root), os Itens e o Produto.**
 
 ```mermaid
-classDiagram
-    class Cart {
-        +Long id
-        +List~CartItem~ items
-        +BigDecimal totalAmount
-        +CartStatus status
-        +calculateTotal()
-        +applyDiscount(DiscountPolicy policy)
+diagrama de classe
+    classe Carrinho {
+        +ID longo
+        +List~ItemCarrinho~ itens
+        +ValorDecimalGrandeTotal
+        +StatusCarrinho status
+        +calcularTotal()
+        +aplicarDesconto(PoliticaDesconto politica)
     }
 
-    class CartItem {
-        +Long id
-        +Product product
-        +Integer quantity
-        +BigDecimal subtotal
-        +updateSubtotal()
+    classe ItemCarrinho {
+        +ID longo
+        +Produto produto
+        +Inteiro
+        +Subtotal decimal grande
+        +atualizarSubtotal()
     }
 
-    class Product {
-        +Long id
-        +String name
-        +BigDecimal price
+    classe Produto {
+        +ID longo
+        +Nome da string
+        +BigDecimal preco
     }
 
-    class DiscountPolicy {
+    classe PolíticaDesconto {
         <<interface>>
-        +apply(BigDecimal amount)
+        +aplicar(BigDecimal valor)
     }
 
-    class PixDiscount {
-        +apply(BigDecimal amount)
+    classe DescontoPix {
+        +aplicar(BigDecimal valor)
     }
 
-    class CreditCardDiscount {
-        +apply(BigDecimal amount)
+    classe DescontoCartaoCredito {
+        +aplicar(BigDecimal valor)
     }
 
-    Cart "1" *-- "0..*" CartItem : contains
-    CartItem "n" --> "1" Product : references
-    DiscountPolicy <|.. PixDiscount : implements
-    DiscountPolicy <|.. CreditCardDiscount : implements
-    Cart ..> DiscountPolicy : uses
+    Carrinho "1" *-- "0..*" ItemCarrinho : contém
+    ItemCarrinho "n" --> "1" Produto : referencia
+    PoliticaDesconto <|.. DescontoPix : implementa
+    PoliticaDesconto <|.. DescontoCartaoCrédito : implementa
+    Carrinho ..> PoliticaDesconto : usa
 
 

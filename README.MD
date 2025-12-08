@@ -168,6 +168,12 @@ SELECT * FROM cart_items;
 5. **Strategy Pattern**: `DiscountPolicy` permite novos tipos de pagamento
 
 ```
+## 📄 **Licença**
+Projeto acadêmico - Livre para uso educacional.
+ 
+**Disciplina:** Padrões Arquiteturais  
+**Data:** Dezembro 2025
+
 ## **Diagrama**
 ## **Este diagrama ilustra a seção 4 do seu relatório, mostrando a relação entre o Carrinho (Aggregate Root), os Itens e o Produto.**
 
@@ -215,11 +221,6 @@ classDiagram
     DiscountPolicy <|.. CreditCardDiscount : implements
     Cart ..> DiscountPolicy : uses
 
-## 📄 **Licença**
-Projeto acadêmico - Livre para uso educacional.
- 
-**Disciplina:** Padrões Arquiteturais  
-**Data:** Dezembro 2025
 
 
 

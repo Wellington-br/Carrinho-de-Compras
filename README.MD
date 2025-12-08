@@ -221,12 +221,4 @@ classDiagram
     DiscountPolicy <|.. CreditCardDiscount : implements
     Cart ..> DiscountPolicy : uses
 
-## **Explicação do Diagrama para o Relatório:**
-Composição (*--): Indica que os CartItem pertencem ao Cart. Se o carrinho for deletado, os itens também são (característica do Aggregate Root).
-
-Associação (-->): O item do carrinho apenas referencia um produto existente, mas o produto existe independentemente do carrinho.
-
-Herança/Interface (<|..): Mostra o Strategy Pattern, onde as regras de desconto (Pix e Cartão) implementam uma interface comum, permitindo que o Cart aplique descontos sem conhecer a regra específica.
-
-
 
